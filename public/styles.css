@@ -216,7 +216,7 @@ body {
 
 .carousel-container {
   position: relative;
-  max-width: 800px;
+  max-width: 600px;
   margin: auto;
   overflow: hidden; /* Hides the images that are out of bounds */
   border-radius: 8px;
@@ -230,7 +230,8 @@ body {
 }
 
 .carousel-slide img {
-  width: 100%; /* Ensures each image takes up the full width of the container */
+  flex: 0 0 100%;
+  width: 100%;
   height: auto;
   display: block;
 }
